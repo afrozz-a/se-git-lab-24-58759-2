@@ -1,6 +1,8 @@
-Initial Setup
+&#x20;T-01: Create Event
 
-\- Created the project repository.
+\- Added the Create Event feature.
 
-\- Added initial project documentation.
+\- Added the user story and acceptance criteria.
+
+\- Updated project feature documentation.
 
