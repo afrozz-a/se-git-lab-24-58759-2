@@ -1,0 +1,11 @@
+
+Card ID: T-02
+
+Title: View All Events
+
+User Story:
+As a user,
+I want to view all available events,
+So that I can monitor upcoming and existing events.
+
+Acceptance Criteria: All saved events are displayed with their details.
